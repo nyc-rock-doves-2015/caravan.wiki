@@ -4,7 +4,7 @@ Model tests:
  2. Setup a factory for your model in spec/factories.
  3. Test if it can be created, edited, deleted, etc.
  4. Test associations if applicable (may have to create a factory for the association or create the associated object and shovel it in by hand after your let() for your model's object.
-    example:
+    example:<br>
     factory :post do
      # ...
       association :author, factory: :user, last_name: "Writely"
