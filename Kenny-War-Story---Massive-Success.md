@@ -4,6 +4,8 @@ Overview: We created Caravan with using a Rails backend and jQuery on the front 
 
 2) We went jQuery paired with bootstrap to handle the animations that you saw across the site.
 
+3) We created the app using an agile development workflow, we used slack for communication, github for code collaboration, trello for our workflow, and circleci for our test coverage.
+
 We are happy that we went with known technologies, which allowed us to explore more features rather than losing time fighting with frameworks
 
 
