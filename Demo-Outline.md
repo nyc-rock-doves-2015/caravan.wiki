@@ -3,7 +3,7 @@
   - over guestimating rental car/truck space
   - half-empty U-haul
 - Sender pov:
-  - need to ship something
+  - need to ship musical equipment to SF
 
 2. Demo
 
