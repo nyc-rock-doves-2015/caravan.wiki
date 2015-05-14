@@ -1,4 +1,4 @@
-1) So, as a shipping app we had to deal with a lot of logistical issues which translated complex models and migrations. For that reason the obvious choice for us was Rails. It was our most familiar framework and the best at dealing with heavy backend sites.
+1) So, as a shipping app we had to deal with a lot of logistical issues which translated complex models and migrations. For that reason chose Rails as our backend framework. Its our most familiar framework and we knew it could handle the backend complexity with ease. 
 
 2) To keep our UX simple and easy to use and hide as much of the complexity from the user, we used bootstrap and jquery on the front end.
 
