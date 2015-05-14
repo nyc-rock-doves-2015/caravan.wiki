@@ -1,14 +1,15 @@
-So, since Caravan had to deal with some complex logistical issues, we decided to use our most familiar framework, rails for the backend. 
+1) So, as a shipping app we had to deal with a lot of logistical issues which translated complex models and migrations. For that reason we took on Rails for our backend.
 
-To keep our user experience simple and easy to use we used bootstrap as our ccs framework and jquery to handle animations across the site. 
+2) To keep our UX simple and easy to use and hide as much of the complexity from the user, we used bootstrap and jquery on the front end.
 
-Because we were dealing with such a feature heavy site, an agile development workflow helped us develop in parallel with minimum blocking.
+3) Because we were dealing with such a feature heavy site, an agile development workflow was essential to allow us to work in parallel with minimum blocking.
 
-Through the use of trello and slack we were able to delegate tasks and communicate easily.
+Our development toolkit included the use of 
+trello and slack, which let us delegate tasks and communicate easily.
+and
+Github and CircleCi, which helped us collaborate on code and monitor our test coverage. 
 
-And Github and CircleCi helped us collaborate on code and monitor our test coverage. 
-
-We ended up having around 80% test coverage which allowed us to catch bugs that appeared across the site.
+We ended up having around 80% test coverage which kept us on top of bugs that appeared across the site.
 
 In retrospec, we are really glad that we went with known technologies, which allowed us to explore more features rather than losing time fighting with frameworks
 
