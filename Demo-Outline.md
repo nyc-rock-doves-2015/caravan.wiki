@@ -9,4 +9,4 @@
 
 
 3. War Stories
-- scoping 1st iteration app vs logistical considerations of shipping (volume shapes)
+- scoping 1st iteration app vs logistical considerations of shipping (volume shapes visualization)
