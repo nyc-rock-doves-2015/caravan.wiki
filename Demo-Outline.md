@@ -9,4 +9,4 @@
 
 
 3. War Stories
-- scoping 1st iteration app vs logistical considerations of shipping (volume shapes visualization): we needed to focus on Caravan's core service: connecting two people-- a driver and a sender.
+-- scoping 1st iteration app vs logistical considerations of shipping (volume shapes visualization): we needed to focus on Caravan's core service: connecting two people-- a driver and a sender.
