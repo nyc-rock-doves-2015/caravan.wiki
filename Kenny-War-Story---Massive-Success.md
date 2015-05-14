@@ -1,11 +1,17 @@
-Overview: We created Caravan with using a Rails backend and jQuery on the front end
+So, since Caravan had to deal with some complex logistical issues, we decided to use our most familiar framework, rails for the backend. 
 
-1) We chose Rails for our backend because thats what we were comfortable with and we knew it could handle the complex logistics of our app.
+To keep our user experience simple and easy to use we used bootstrap as our ccs framework and jquery to handle animations across the site. 
 
-2) We went with Bootstrap to provide the users with a clean ux and jquery to handle the animations accross the app like the trip search, modals, and datepickers.
+Because we were dealing with such a feature heavy site, an agile development workflow helped us develop in parallel with minimum blocking.
 
-3) We created Caravan using agile dev. We used trello to delegate tasks, we monitored our test coverage using CircleCi, we were in constant communication through slack, and had code collaboration through github.
+Through the use of trello and slack we were able to delegate tasks and communicate easily.
 
-We are happy that we went with known technologies, which allowed us to explore more features rather than losing time fighting with frameworks
+And Github and CircleCi helped us collaborate on code and monitor our test coverage. 
+
+We ended up having around 80% test coverage which allowed us to catch bugs that appeared across the site.
+
+In retrospec, we are really glad that we went with known technologies, which allowed us to explore more features rather than losing time fighting with frameworks
+
+I'd like to pass it on to Grant to discuss details about our code.
 
 
